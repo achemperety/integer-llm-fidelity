@@ -1,0 +1,33 @@
+integer-llm-fidelity
+Copyright (c) 2026 achemperety
+
+Licences for this repository:
+
+1. Code: the MIT License (LICENSE). This covers every file under e1-harness/qfid/, e1b-harness/qfid/, e1c-harness/qfid/ and
+   the tests/ directories.
+
+2. Text and results: Creative Commons Attribution 4.0 International (LICENSES/CC-BY-4.0.txt). This covers README.md,
+   protocols/, the harness README.md files and every file under results/.
+
+3. Third-party texts inside the input files (prompts_e1.json and heldout_e1b.json, in each harness directory):
+
+   a. Python standard-library excerpts. The "code" prompts, the code calibration sequences and the code held-out windows
+      are excerpts of CPython 3.13 standard-library source files: modules from the "cpython-stdlib/" directory, named in
+      each item's "source" field. They are distributed under the Python Software Foundation License Version 2.
+      The full CPython licence text, including the PSF License Agreement, is in LICENSES/CPython-LICENSE.txt
+      (as shipped with CPython 3.13.6).
+
+      Copyright (c) 2001 Python Software Foundation; All Rights Reserved.
+
+      Changes made: each excerpt is a contiguous passage cut from the original file and limited to a fixed number of
+      tokens. The prompts and held-out windows start at a top-level "def" or "class". Nothing else was changed.
+
+   b. Project Gutenberg texts. The "prose" and "chat" prompts, the prose calibration sequences and the prose held-out
+      windows are excerpts of public-domain books from the Project Gutenberg selection distributed with the NLTK corpus
+      ("gutenberg/" in each item's "source" field). They are in the public domain.
+
+   These texts keep their own terms. Neither the MIT License nor CC BY 4.0 applies to them.
+
+4. Not redistributed:
+   - The model, TinyLlama/TinyLlama-1.1B-Chat-v1.0 (Apache-2.0), is downloaded from its pinned revision.
+   - The SLP paper (arXiv:2609.27367), listed in locks/E1b-MANIFEST.sha256, can be downloaded from arXiv.

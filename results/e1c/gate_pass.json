@@ -1,0 +1,1 @@
+{"argmax_agreement": 1.0, "max_abs_dlogit": 4.291534423828125e-05, "greedy_32_identical": true, "pass": true, "versions": {"torch": "2.15.0+cpu", "transformers": "5.24.1", "numpy": "2.5.5", "tokenizers": "0.23.3", "python": "3.13.18", "threads": {"OPENBLAS_NUM_THREADS": "3", "OMP_NUM_THREADS": "3", "MKL_NUM_THREADS": "3"}, "torch_num_threads": 3}}
