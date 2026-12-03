@@ -1,6 +1,6 @@
 # integer-llm-fidelity: pre-registered measurements on TinyLlama-1.1B-Chat
 
-This release holds the code, protocols, timestamped locks and results behind the write-up "How faithful is an integer LLM?" [link to be added on publication].
+This release holds the code, protocols, timestamped locks and results behind the write-up "How faithful is an integer LLM?" (https://ethresear.ch/t/how-faithful-is-an-integer-llm-pre-registered-measurements-on-tinyllama-1-1b-with-shift-only-integer-arithmetic/26328).
 
 **What was measured:** how often an integer-quantised TinyLlama-1.1B-Chat-v1.0 chooses the same token as the float model, and what the integer arithmetic costs in held-out language-modelling loss. The integer recipe uses power-of-two shifts only, and every intermediate stays below 2^29.9 in magnitude. There were three experiments:
 
